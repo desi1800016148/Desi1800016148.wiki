@@ -25,4 +25,4 @@ Langkah -langkah pembuatan Buku Alamat:
 24. Ketik ng g c detail-list pada CMD
 25. Koding kode pada deetail listcomponent.html
 26. Ketik ng g service api padaCMD
-27. Membuat data base pada phpmydmin daabase
+27. Membuat data base pada phpmydmin database
